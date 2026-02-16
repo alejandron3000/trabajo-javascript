@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.9);
+    padding: 15px;
+    z-index: 1000;
+    box-shadow: 0 0 10px black;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('../img/gym1.jpg') center/cover no-repeat;
+}
+
+.hero h1 {
+    font-size: 3em;
+    text-shadow: 0 0 10px black;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* TARJETAS */
+.card {
+    background: rgba(0,0,0,0.7);
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00e5ff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* BOTONES */
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #00e5ff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+}
+
+/* CARRUSEL */
+.carrusel {
+    position: relative;
+    width: 60%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.carrusel img {
+    width: 100%;
+    display: none;
+    border-radius: 15px;
+    transition: transform 0.5s;
+}
+
+.carrusel img.active {
+    display: block;
+}
+
+.carrusel img:hover {
+    transform: scale(1.1);
+}
+
+.boton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.izq { left: 10px; }
+.der { right: 10px; }
+
+/* FORMULARIO */
+form {
+    width: 60%;
+    margin: auto;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+}

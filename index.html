@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Kings</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Fitness Kings</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="presupuesto.html">Presupuesto</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Bienvenido a Fitness Kings</h2>
+    <p>Tu gimnasio en el centro de Madrid.</p>
+
+    <div id="noticias"></div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Fitness Kings</p>
+</footer>
+
+<script>
+fetch('data/noticias.json')
+.then(res => res.json())
+.then(data => {
+    let contenedor = document.getElementById("noticias");
+    data.forEach(noticia => {
+        contenedor.innerHTML += `
+            <div class="card">
+                <h3>${noticia.titulo}</h3>
+                <p>${noticia.contenido}</p>
+            </div>
+        `;
+    });
+});
+</script>
+
+</body>
+
+</html>
+<section class="hero">
+    <h1>Fitness Kings 💪</h1>
+    <p>El gimnasio que transformará tu vida</p>
+</section>

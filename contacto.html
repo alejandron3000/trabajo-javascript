@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Contacto</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="presupuesto.html">Presupuesto</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Estamos en Puerta del Sol</h2>
+    <div id="map" style="height:400px;"></div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Fitness Kings</p>
+</footer>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+var map = L.map('map').setView([40.4168, -3.7038], 15);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: 'OpenStreetMap'
+}).addTo(map);
+
+L.marker([40.4168, -3.7038]).addTo(map)
+    .bindPopup("Fitness Kings - Puerta del Sol")
+    .openPopup();
+</script>
+
+</body>
+</html>
